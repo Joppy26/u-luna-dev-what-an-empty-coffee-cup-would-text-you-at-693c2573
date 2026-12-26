@@ -8,7 +8,7 @@ Bounty: [What an Empty Coffee Cup Would Text You at 3 PM](https://make.fun/bount
 
 A deterministic Python program (standard library only) that writes one witty text, max 160 characters, from an empty desk mug at 3 PM begging for a refill, to `entry.txt`.
 
-> 3pm. hi, ur mug here. empty since 11, ignored through 2 meetings, now just a ring stain with a handle. refill me or i apply to become a pen holder.
+> 3pm. ur mug here. dry since 11, ghosted thru 2 meetings. i'm just a ring stain w/ a handle now. refill me or i hold pens for ur coworker.
 
 ## Run
 
